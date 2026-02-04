@@ -45,7 +45,7 @@
     "migrateCharts": "node_modules/.bin/ts-node src/commands/migrateCharts.ts"
   },
   "dependencies": {
-    "@apollo/server": "^4.9.3",
+    "@apollo/server": "^5.4.0",
     "@azure/storage-blob": "^12.25.0",
     "@erxes/api-utils": "*",
     "@kubernetes/client-node": "^0.20.0",
