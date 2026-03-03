@@ -58,6 +58,6 @@
     "erxes-telemetry": "^1.0.4",
     "express": "^4.17.2",
     "validator": "^13.5.2",
-    "underscore": "^1.13.2"
+    "underscore": "^1.13.8"
   }
 }
