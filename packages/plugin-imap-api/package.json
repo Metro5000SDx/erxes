@@ -8,7 +8,7 @@
   "dependencies": {
     "@erxes/api-utils" : "*",
     "base64-stream": "^1.0.0",
-    "mailparser": "^3.5.0",
+    "mailparser": "^3.9.3",
     "node-imap": "^0.9.6",
     "nodemailer": "^6.8.0",
     "redlock" : "4.2.0"
